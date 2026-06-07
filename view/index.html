@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Compartir archivos por WiFi</title>
+    <link rel="stylesheet" href="../models/style.css"/>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>📡 SHARE YOUR DOCUMENTS WITH MY PAGE</h1>
+            <div class="subtitle">Transfiere archivos entre dispositivos en la misma red</div>
+            
+            <div id="deviceStatus" class="device-info">
+                📱 Esperando conexión...
+            </div>
+            
+            <div class="file-area" id="fileArea">
+                📂 Haz clic para seleccionar un archivo
+                <input type="file" id="fileInput">
+            </div>
+            
+            <div id="fileInfo" class="selected-file" style="display: none;"></div>
+            
+            <button id="sendBtn" disabled>📤 Enviar archivo</button>
+            
+            <div id="progressBar" class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+            
+            <div id="status" class="status" style="display: none;"></div>
+        </div>
+        
+        <div class="card">
+            <h3>📖 Cómo usar</h3>
+            <ol style="margin-left: 20px; color: #666; line-height: 1.6;">
+                <li>Abre esta misma página en tu teléfono</li>
+                <li>Espera a que aparezca el otro dispositivo</li>
+                <li>Selecciona un archivo en el dispositivo que enviará</li>
+                <li>Presiona "Enviar"</li>
+                <li>¡Acepta la transferencia en el otro dispositivo!</li>
+            </ol>
+            <p style="margin-top: 15px; font-size: 0.8rem; color: #999;">
+                ⚡ Los dos dispositivos deben estar en el mismo WiFi
+            </p>
+        </div>
+    </div>
+
+    <script src="../mecanismo/logica.js"></script>
+</body>
+</html>
